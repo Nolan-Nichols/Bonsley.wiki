@@ -1,7 +1,7 @@
 ![Recipe Form Uploader Demo](https://github.com/Nolan-Nichols/Bonsley/blob/master/img/Recipe%20Upload%20Form%20Example.png)
 
 
-Usability is fairly straightforward, however since the site isn't completed, you'll have to navigate it at your own risk.
+Usability is fairly straightforward, however since the site isn't completed, you'll have to navigate it at your own risk. Don't mind the lack of "prettiness" as this is just a demo for now :)
 
 When a user navigates to the create recipe page, form input is shown:
 
