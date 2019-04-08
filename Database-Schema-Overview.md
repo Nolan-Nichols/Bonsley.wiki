@@ -5,7 +5,7 @@ So far, this is what the database looks like. Nothing fancy and I'm sure that th
 
 Tables
 
-recipe
+[recipe]
 The heart of the database!
 
      id: Auto increments and acts as the unique identifier for an individual recipe
@@ -15,7 +15,7 @@ The heart of the database!
      cook_time: Estimated time that it takes to actually cook the recipe dish
      creation_date: Time and date that the recipe was created
 
-recipe_ingredients
+[recipe_ingredients]
 A table linking recipe and its ingredients together using a recipe's id an an ingredient id
  
      id: Auto increment
@@ -24,13 +24,13 @@ A table linking recipe and its ingredients together using a recipe's id an an in
      qty: the ingredient quantity needed for the recipe
      unit: the unit measurement type for an ingredient needed for the recipe
 
-ingredient
+[ingredient]
 Ingredient data
   
      id: Unique identifier for an ingredient
      name: Ingredient name
 
-instructions
+[instructions]
 Instructions for a recipe
   
      id: Auto increment
@@ -38,6 +38,6 @@ Instructions for a recipe
      step_number: Provides a way to show sequential steps on how to prepare a recipe and its ingredients
      instruction: The actual instructions on how to prepare a dish
 
-users
+[users]
 
 Probably not worth explaining, have a look at the image above!
